@@ -215,7 +215,7 @@ window.ECO_DATA = [
     "authority": "CRA / SSPD / ORO / facturador",
     "benefit": "Desde 01/01/2027 la metodología modifica componentes del aprovechamiento para usuarios beneficiarios, según segmento.",
     "requirements": "Separación efectiva, presentación en microrruta ORO, dirección y NUIS, verificación y reporte SUI conforme a regulación.",
-    "limits": "No es porcentaje fijo de factura. El registro RUPS no sustituye las condiciones ORO. Confirmar segmento y clasificación de prestador; no aplica automáticamente a RCD.",
+    "limits": "No es porcentaje fijo de factura. El registro RUPS no sustituye las condiciones ORO. Confirmar segmento y clasificación de prestador; no aplica automáticamente a RCD. El nuevo marco CRA 1040 se dirige a prestadores sujetos a su ámbito, municipios/distritos de más de 5.000 suscriptores en áreas urbanas; consultar excepciones y segmento.",
     "sources": [
       {
         "name": "CRA 1040/2026",
@@ -319,9 +319,13 @@ window.ECO_DATA = [
     "article": "Art. 19 Res. 472 modificado por art. 9 Res. 1257",
     "authority": "MinAmbiente / autoridad ambiental regional",
     "benefit": "Acreditar avance de metas de aprovechamiento según categoría del municipio de la obra.",
-    "requirements": "Gran generador; determinar base de cálculo legal, categoría municipal y gestión efectiva con soportes; aplicar exclusiones de la norma.",
+    "requirements": "Gran generador: aplicar la meta del año de terminación del proyecto al peso de RCD generados, excluyendo productos de excavación y sobrantes de adecuación del terreno. Si abarca varios municipios, usar la meta más exigente. Documentar aprovechamiento efectivo.",
     "limits": "No es descuento de impuestos ni garantía de cierre de obra sin sanciones. Registro RUPS de aseo y régimen RCD son distintos.",
     "sources": [
+      {
+        "name": "Artículo 19 consolidado",
+        "url": "https://normas.cra.gov.co/gestor/docs/resolucion_minambienteds_0472_2017.htm#19"
+      },
       {
         "name": "Resolución 472/2017",
         "url": "https://www.minambiente.gov.co/documento-normativa/resolucion-0472-de-2017/"
@@ -648,6 +652,38 @@ window.ECO_DATA = [
     "requirements": "Convenios, reglas transparentes, financiación, protección de datos y condiciones de redención.",
     "limits": "No es incentivo estatal ni obligación legal de comercios. Sin tasa por kg aprobada.",
     "sources": [],
+    "reviewed": "2026-11-30"
+  },
+  {
+    "id": "R04",
+    "title": "Incentivos territoriales para usar RCD reciclados",
+    "type": "Contractual",
+    "actors": [
+      "Constructoras",
+      "Empresas",
+      "Entidades públicas"
+    ],
+    "waste": [
+      "RCD"
+    ],
+    "territory": "Nacional",
+    "status": "Condicionado",
+    "norm": "Resolución 472 de 2017 modificada por Resolución 1257 de 2021",
+    "article": "Art. 17 numeral 2, modificado por art. 7 de la Resolución 1257",
+    "authority": "Departamentos, municipios y distritos",
+    "benefit": "Las entidades territoriales pueden crear incentivos para utilizar materiales reciclados provenientes de RCD en infraestructura pública de su jurisdicción.",
+    "requirements": "Localizar el instrumento territorial que crea el incentivo, sus beneficiarios, vigencia y condiciones de aplicación al proyecto.",
+    "limits": "La facultad nacional no crea automáticamente descuentos o puntajes. No se ha identificado aún el incentivo concreto aplicable a Tuluá.",
+    "sources": [
+      {
+        "name": "Art. 17 consolidado",
+        "url": "https://normas.cra.gov.co/gestor/docs/resolucion_minambienteds_0472_2017.htm#17"
+      },
+      {
+        "name": "Resolución 1257/2021",
+        "url": "https://normas.cra.gov.co/gestor/docs/resolucion_minambienteds_1257_2021.htm"
+      }
+    ],
     "reviewed": "2026-11-30"
   }
 ];
